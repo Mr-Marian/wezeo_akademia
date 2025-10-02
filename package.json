@@ -16,7 +16,7 @@
     "build": "npm-run-all copy:html build:css",
     "build:css": "postcss src/input.css -o dist/output.css",
     "start": "live-server dist/"
-},
+  },
   "devDependencies": {
     "autoprefixer": "^10.4.21",
     "chokidar-cli": "^3.0.0",

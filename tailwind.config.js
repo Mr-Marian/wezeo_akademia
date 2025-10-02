@@ -1,9 +1,10 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
-    "./public/**/*.{html,js}",  // ✅ Správna cesta!
+    "./public/**/*.{html,js}",
     "./dist/**/*.{html,js}",
     "./src/**/*.{html,js}",
+    "./js/**/*.{html,js}",
   ],
   
   theme: {
@@ -54,7 +55,7 @@ module.exports = {
         'fluid': 'calc(1.375rem + 1.5vw)',
       },
       screens: {
-        'my-xxl': '1356px',
+        'my-xxl': '1400px',
         'my-xl': '1200px',
         'my-lg': '992px',
         'my-md': '768px',
