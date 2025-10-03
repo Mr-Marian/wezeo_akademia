@@ -37,12 +37,12 @@
     }
 
     nav, .navbar, .main-navbar {
-        @apply !h-[57px];
+        @apply my-xl:h-[80px] h-[57px] py-2;
     }
 
     .container-set {
-        @apply my-lg:w-[960px] my-xl:w-[1140px] my-xxl:w-[1320px]; 
-        @apply container mx-auto flex items-center px-3;
+        @apply my-xxl:w-[1320px] my-xl:w-[1140px] my-lg:w-[960px] my-md:w-[720px] my-sm:w-[540px] w-full; 
+        @apply mx-auto flex items-center px-3;
     }
 
     .navbar {
@@ -55,7 +55,11 @@
 
     .navbar-brand {
         @apply py-[5px] mr-4 text-xl no-underline whitespace-nowrap;
-    }   
+    }
+    
+    .brand {
+        @apply w-[120px] h-[28px];
+    }
 
     #thinSpan {
         @apply font-thin;
@@ -71,8 +75,9 @@
     }
 
     .nav-link {
-        @apply tracking-wide text-sm font-semibold hover:text-main;
-        @apply p-2;
+        @apply tracking-wide text-sm font-semibold;
+        @apply hover:text-main;
+        @apply py-2;
         @apply h-[37px];
     }
 
@@ -97,7 +102,7 @@
     }
 
     .navbartoggler {
-        @apply text-gray-500 hover:text-gray-700 md:hidden p-2 rounded-md focus:outline-none;
+        @apply text-txt-600 md:hidden p-2 rounded-md focus:outline-none;
     }
 
     /* dropdown menu */
@@ -115,7 +120,7 @@
     
     .dropdown-item {
         @apply block w-full h-auto py-1 px-6 clear-both;
-        @apply font-normal text-inherit whitespace-nowrap bg-transparent;
+        @apply font-semibold text-sm text-inherit whitespace-nowrap bg-transparent;
         @apply hover:text-main focus:text-main;
 
     }
@@ -125,7 +130,7 @@
     .btn {
         @apply font-light text-sm;
         @apply inline-block;
-        @apply px-5 py-3;
+        @apply w-[158px] h-[46px] px-5 py-3;
         @apply bg-main rounded-md text-white;
     }
 

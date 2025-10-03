@@ -20,20 +20,21 @@
     </header>
 
     <nav class="navbar main-navbar navbar-light"> 
-        <div class="container-set justify-between">
+        <div class="container-set">
             <a href="/" class="navbar-brand">
-                <img src="https://openlab.sk/wp-content/themes/wp-bootstrap-starter/assets/images/openlab-logo.svg" alt="logo" width="120" height="28">
-            </a>
-            
+                <img class="brand block" src="https://openlab.sk/wp-content/themes/wp-bootstrap-starter/assets/images/openlab-logo.svg" alt="logo" width="120" height="28">
+            </a>            
             <div id="navMenuContent" class="flex flex-grow items-center justify-end">
-                <ul class="hidden my-xl:flex mx-auto my-ml-12 place-items-baseline">
+                <ul class="nav-menu hidden h-[53px] my-xl:flex mx-auto my-xxl:ml-12 my-xl:ml-11 place-items-baseline">
                     <li class="nav-item ">
                         <a class="nav-link" href="/">Úvod</a>
                     </li>
                     
-                    <li class="nav-item dropdown items-center group relative">
+                    <li class="flex nav-item dropdown items-center group relative">
                         <a class="nav-link flex items-center" href="/openlaby">
-                            OpenLab
+                            OpenLab                            
+                        </a>
+                        <a href="/">
                             <svg class="ml-2 h-3 w-3 transform translate-y-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7" />
                             </svg>
@@ -52,9 +53,11 @@
                         </ul>
                     </li>
 
-                    <li class="nav-item dropdown !items-center group relative">
+                    <li class="flex nav-item dropdown !items-center group relative">
                         <a class="nav-link flex items-center"> 
-                            Online hodiny
+                            Online hodiny                            
+                        </a>
+                        <a href="/">
                             <svg class="ml-2 h-3 w-3 transform translate-y-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7" />
                             </svg>
@@ -88,7 +91,7 @@
                     <button class="btn">Pridajte sa k nám</button> 
                 </a>
 
-                <button id="menuButton" class="my-xl:hidden menu-button navbartoggler" type="button" 
+                <button id="menuButton" class="my-xl:hidden block menu-button navbartoggler" type="button" 
                 data-bs-toggle="collapse" 
                 data-bs-target="#mobileMenu" 
                 aria-controls="mobileMenu"  

@@ -649,7 +649,31 @@ span {
 }
 
 nav, .navbar, .main-navbar {
-  height: 57px !important;
+  height: 57px;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+@media (min-width: 1200px) {
+  nav, .navbar, .main-navbar {
+    height: 80px;
+  }
+}
+
+.container-set {
+  width: 100%;
+}
+
+@media (min-width: 576px) {
+  .container-set {
+    width: 540px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container-set {
+    width: 720px;
+  }
 }
 
 @media (min-width: 992px) {
@@ -667,64 +691,6 @@ nav, .navbar, .main-navbar {
 @media (min-width: 1400px) {
   .container-set {
     width: 1320px;
-  }
-}
-
-.container-set {
-  width: 100%;
-}
-
-@media (min-width: 576px) {
-  .container-set {
-    max-width: 576px;
-  }
-}
-
-@media (min-width: 640px) {
-  .container-set {
-    max-width: 640px;
-  }
-}
-
-@media (min-width: 768px) {
-  .container-set {
-    max-width: 768px;
-  }
-}
-
-@media (min-width: 992px) {
-  .container-set {
-    max-width: 992px;
-  }
-}
-
-@media (min-width: 1024px) {
-  .container-set {
-    max-width: 1024px;
-  }
-}
-
-@media (min-width: 1200px) {
-  .container-set {
-    max-width: 1200px;
-  }
-}
-
-@media (min-width: 1280px) {
-  .container-set {
-    max-width: 1280px;
-  }
-}
-
-@media (min-width: 1400px) {
-  .container-set {
-    max-width: 1400px;
-  }
-}
-
-@media (min-width: 1536px) {
-  .container-set {
-    max-width: 1536px;
   }
 }
 
@@ -765,6 +731,11 @@ nav, .navbar, .main-navbar {
   text-decoration-line: none;
 }
 
+.brand {
+  height: 28px;
+  width: 120px;
+}
+
 #thinSpan {
   font-weight: 100;
 }
@@ -800,7 +771,8 @@ nav, .navbar, .main-navbar {
 }
 
 .nav-link {
-  padding: 0.5rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
   height: 37px;
 }
 
@@ -832,12 +804,7 @@ nav, .navbar, .main-navbar {
   border-radius: 0.375rem;
   padding: 0.5rem;
   --tw-text-opacity: 1;
-  color: rgb(107 114 128 / var(--tw-text-opacity, 1));
-}
-
-.navbartoggler:hover {
-  --tw-text-opacity: 1;
-  color: rgb(55 65 81 / var(--tw-text-opacity, 1));
+  color: rgb(26 35 47 / var(--tw-text-opacity, 1));
 }
 
 .navbartoggler:focus {
@@ -893,7 +860,9 @@ nav, .navbar, .main-navbar {
   padding-right: 1.5rem;
   white-space: nowrap;
   background-color: transparent;
-  font-weight: 400;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
   color: inherit;
 }
 
@@ -914,6 +883,8 @@ nav, .navbar, .main-navbar {
   line-height: 1.25rem;
   font-weight: 300;
   display: inline-block;
+  height: 46px;
+  width: 158px;
   padding-left: 1.25rem;
   padding-right: 1.25rem;
   padding-top: 0.75rem;
@@ -1056,6 +1027,10 @@ nav, .navbar, .main-navbar {
   margin-top: 1rem;
 }
 
+.block {
+  display: block;
+}
+
 .flex {
   display: flex;
 }
@@ -1074,6 +1049,10 @@ nav, .navbar, .main-navbar {
 
 .h-\[50px\] {
   height: 50px;
+}
+
+.h-\[53px\] {
+  height: 53px;
 }
 
 .w-3 {
@@ -1134,10 +1113,6 @@ nav, .navbar, .main-navbar {
 
 .justify-center {
   justify-content: center;
-}
-
-.justify-between {
-  justify-content: space-between;
 }
 
 .gap-1 {
@@ -1262,6 +1237,10 @@ nav, .navbar, .main-navbar {
   .my-lg\:w-5\/12 {
     width: 41.666667%;
   }
+
+  .my-lg\:justify-end {
+    justify-content: flex-end;
+  }
 }
 
 @media (min-width: 1024px) {
@@ -1279,6 +1258,10 @@ nav, .navbar, .main-navbar {
     margin-bottom: 0px;
   }
 
+  .my-xl\:ml-11 {
+    margin-left: 2.75rem;
+  }
+
   .my-xl\:mt-0 {
     margin-top: 0px;
   }
@@ -1293,5 +1276,11 @@ nav, .navbar, .main-navbar {
 
   .my-xl\:hidden {
     display: none;
+  }
+}
+
+@media (min-width: 1400px) {
+  .my-xxl\:ml-12 {
+    margin-left: 3rem;
   }
 }
