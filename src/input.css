@@ -53,6 +53,50 @@
         @apply bg-white text-gray-800 shadow-md;
     }
 
+    /* .nav-menu desktop */
+
+    .nav-menu {
+            @apply flex h-[53px] mx-auto my-xxl:ml-12 my-xl:ml-11 my-xl:place-items-baseline;
+        
+    }
+
+    /* .nav-menu mobile */
+
+    @media (max-width: 1199.99px) {
+     .nav-menu {
+        @apply fixed flex-col  z-20 w-[280px] max-w-[90vw] h-full;
+        @apply right-0 top-[57px] ;
+        @apply translate-x-full transition ease-out duration-300 transform;
+        @apply bg-white items-center;
+     }
+     
+     .nav-menu.menu-is-open {
+        @apply translate-x-0;
+     }
+
+     .nav-menu.menu-is-open .dropdown-toggle-arrow {
+        @apply !hidden;
+     }
+     
+     .nav-menu.menu-is-open .dropdown {
+        @apply flex-col;
+     }
+
+     .nav-menu.menu-is-open .nav-item:nth-child(2) .dropdown-menu {
+        @apply static top-full block w-full justify-center;
+     }
+
+     .nav-menu.menu-is-open .dropdown:nth-child(3) {
+        @apply flex-row;
+     }
+
+     .nav-menu.menu-is-open .menu-item {
+        @apply mx-0 mb-4;
+     }
+
+    }
+
+
     .navbar-brand {
         @apply py-[5px] mr-4 text-xl no-underline whitespace-nowrap;
     }
@@ -81,30 +125,17 @@
         @apply h-[37px];
     }
 
-    /* MOBILE MENU */
+    
 
-    .navbar-mobile {
-        @apply my-xl:!hidden;
-        @apply fixed top-0 right-0 h-full w-80 max-w-[90vw];    
-        @apply bg-white shadow-2xl;
-        @apply transform translate-x-full transition-transform duration-300 ease-in-out;
-        @apply z-50 overflow-y-auto;
+    .menu-button.active #burgerIcon {
+        @apply hidden;
     }
 
-    .navbar-mobile.menu-is-open {
-        @apply translate-x-0;
+    .menu-button.active #closeIcon {
+        @apply block;
     }
-
-    .menu-button {
-        @apply px-3 py-1; 
-        @apply rounded-md focus:outline-none focus:ring-offset-2 focus:ring-indigo-500;
-        @apply my-lg:block;
-    }
-
-    .navbartoggler {
-        @apply text-txt-600 md:hidden p-2 rounded-md focus:outline-none;
-    }
-
+    
+    
     /* dropdown menu */
 
     .dropdown {
@@ -116,6 +147,10 @@
         @apply w-[135px] rounded-md  bg-white leading-loose;
         @apply absolute top-full;
         @apply border-0 p-0 z-50;
+    }
+
+    .nav-menu.menu-is-open .dropdown-menu {
+        @apply static;
     }
     
     .dropdown-item {

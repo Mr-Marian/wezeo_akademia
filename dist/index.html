@@ -25,65 +25,65 @@
                 <img class="brand block" src="https://openlab.sk/wp-content/themes/wp-bootstrap-starter/assets/images/openlab-logo.svg" alt="logo" width="120" height="28">
             </a>            
             <div id="navMenuContent" class="flex flex-grow items-center justify-end">
-                <ul class="nav-menu hidden h-[53px] my-xl:flex mx-auto my-xxl:ml-12 my-xl:ml-11 place-items-baseline">
-                    <li class="nav-item ">
+                <ul class="nav-menu ">
+                    <li class="nav-item menu-item">
                         <a class="nav-link" href="/">Úvod</a>
                     </li>
                     
-                    <li class="flex nav-item dropdown items-center group relative">
+                    <li class="flex nav-item menu-item dropdown items-center group relative">
                         <a class="nav-link flex items-center" href="/openlaby">
                             OpenLab                            
                         </a>
-                        <a href="/">
+                        <a href="/" class="dropdown-toggle-arrow">
                             <svg class="ml-2 h-3 w-3 transform translate-y-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7" />
                             </svg>
                         </a>
 
                         <ul class="dropdown-menu" aria-labelledby="openlabyDropdown"> 
-                            <li class="mb-2 my-xl:mb-0 mt-4 my-xl:mt-0"> 
+                            <li class="menu-item mb-2 my-xl:mb-0 mt-4 my-xl:mt-0"> 
                                 <a class="dropdown-item" href="/hybridlab">HybridLab</a> 
                             </li> 
-                            <li class="mb-2 my-xl:mb-0 mt-4 my-xl:mt-0"> 
+                            <li class="menu-item mb-2 my-xl:mb-0 mt-4 my-xl:mt-0"> 
                                 <a class="dropdown-item" href="/gameslab">GamesLab</a> 
                             </li>
-                            <li class="mb-2 my-xl:mb-0 mt-4 my-xl:mt-0"> 
+                            <li class="menu-item mb-2 my-xl:mb-0 mt-4 my-xl:mt-0"> 
                                 <a class="dropdown-item" href="/appslab">AppsLab</a> 
                             </li>
                         </ul>
                     </li>
 
-                    <li class="flex nav-item dropdown !items-center group relative">
+                    <li class="flex nav-item menu-item dropdown !items-center group relative">
                         <a class="nav-link flex items-center"> 
                             Online hodiny                            
                         </a>
-                        <a href="/">
+                        <a href="/" class="">
                             <svg class="ml-2 h-3 w-3 transform translate-y-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7" />
                             </svg>
                         </a>
 
                         <ul class="dropdown-menu" aria-labelledby="onlineHodinyDropdown"> 
-                            <li class=""> 
+                            <li class="menu-item mb-2 my-xl:mb-0 mt-4 my-xl:mt-0"> 
                                 <a class="dropdown-item" href="/gameslab-kurz">Hry</a> 
                             </li>
-                            <li class=""> 
+                            <li class="menu-item mb-2 my-xl:mb-0 mt-4 my-xl:mt-0"> 
                                 <a class="dropdown-item" href="/appslab-kurz">Aplikácie</a> 
                             </li>
                         </ul>
                     </li>
 
-                    <li class="nav-item"> 
+                    <li class="nav-item menu-item"> 
                         <a class="nav-link" href="/pre-ucitelov">Pre učiteľov</a> 
                     </li>
                     <li class="nav-item">  
-                        <a class="nav-link" href="/partneri">Partneri</a> 
+                        <a class="nav-link menu-item" href="/partneri">Partneri</a> 
                     </li>
                     <li class="nav-item"> 
-                        <a class="nav-link" href="/moderna-skola">Moderná škola</a> 
+                        <a class="nav-link menu-item" href="/moderna-skola">Moderná škola</a> 
                     </li>
                     <li class="nav-item"> 
-                        <a class="nav-link" href="/caste-otazky">Časté otázky</a> 
+                        <a class="nav-link menu-item" href="/caste-otazky">Časté otázky</a> 
                     </li>
                 </ul>
 
@@ -91,17 +91,21 @@
                     <button class="btn">Pridajte sa k nám</button> 
                 </a>
 
-                <button id="menuButton" class="my-xl:hidden block menu-button navbartoggler" type="button" 
+                
+            </div>
+            <button id="menuButton" class="my-xl:hidden block menu-button navbartoggler" type="button" 
                 data-bs-toggle="collapse" 
                 data-bs-target="#mobileMenu" 
                 aria-controls="mobileMenu"  
                 aria-label="Toggle menu" 
                 aria-expanded="false">
-                        <svg class="h-[21.6px] w-[20px]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="butt" stroke-linejoin="round" stroke-width="2.6" d="M1 4h23M1 12h23M1 20h23"></path>
-                        </svg>                        
-                </button>
-            </div>            
+                <svg id="burgerIcon" class="h-[21.6px] w-[20px]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="butt" stroke-linejoin="round" stroke-width="2.6" d="M1 4h23M1 12h23M1 20h23"></path>
+                </svg> 
+                <svg id="closeIcon" class="h-[21.6px] w-[20px] hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="butt" stroke-linejoin="round" stroke-width="2.6" d="M3 3l18 18M3 21l18-18"></path>
+                </svg>                       
+            </button>            
         </div> 
     </nav>
     
@@ -163,6 +167,6 @@
             </div>
         </div>
     </section>
-    
+    <script src="../js/menu-button.js"></script>
 </body>
 </html>
